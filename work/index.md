@@ -1,6 +1,7 @@
 # Work index
 One line per thing we make: file · what it is.
 - outreach-free-audit.md · free audit outreach, voice-note follow-ups, cold calls
+- outreach-voice-notes.md · universal AI voice-note scripts and voice clone guide (draft)
 - family-photo-popup.md · family photo pop-up event plan
 - grok-research-agents.md · caption, viral and niche research agents
 - portfolio.md · impact-led portfolio case studies
