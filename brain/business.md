@@ -1,9 +1,21 @@
 # Business
 - R&T LABS LTD: creative and marketing agency in Crawley, West Sussex (as of 20 Dec 2026, from me)
 - Three pillars: BUILD (websites, SEO, email), GROW (social media management and campaigns), FILM (video production and photography) (as of 20 Dec 2026, from me)
-- Social content offer: taster shoot, £350 organic, £700 organic + ads (as of 20 Dec 2026, from earlier chats)
 - Current priorities (as of 20 Dec 2026, from Rafay):
   - A clear strategy and intention for every client, and real results for all of them
   - Keep developing our skills; become masters at what we do
   - New year: win more clients. A few potential deals lined up; grow through outreach, building trust and our own content
   - Push our own content, not just clients'
+- Clients: 8 monthly social retainers plus Crawley Talks ad hoc; one file each in clients/ (from Claude memory export, 21 Dec 2026)
+- Packages (from Claude memory export, 21 Dec 2026):
+  - Taster Shoot at the hourly rate, now £100 per hour (was £90); about 2 hours; hired hall or community centre when a space is needed (about £25 to £55 per hour)
+  - Organic Content £350 per month: audit, strategy, 3 to 5 posts a week (Reels and carousels), stories twice a week, monthly report, full account management
+  - Organic + Ads £700 per month including £200 ad spend; can drop to organic after month one
+  - Every proposal has a client position and pain points section and a results section (Studio D, Jimmies videos). Full current pricing, weddings included, is in the Craft doc "PRICING BREAKDOWN"
+- Pricing targets: £500 per month minimum for organic, £900+ for paid plus organic; 30-day rolling contracts, ad spend in the fee (from Claude memory export, 21 Dec 2026)
+- Year 1 goals: systems so workload isn't overwhelming, most clients on ads plus organic, clients paying £900 to £1,000+ per month, enjoyable niches where ROI is easy to prove, a corporate marketing deal (from Claude memory export, 21 Dec 2026)
+- Year 3 goals: consultancy for any business problem, more weddings and film, editing delegated, £100k+ revenue a year. Business plan drafted in Claude Docs 8 Nov 2026 (from Claude memory export, 21 Dec 2026)
+- Biggest worries: work not looking consistently professional, systems failing, too few clients (from Claude memory export, 21 Dec 2026)
+- Open decision: master current clients first, then add higher-paying clients, maybe new niches (from Claude memory export, 21 Dec 2026)
+- Not doing 50/50 deals with new ventures for now: costs, and the team is tied up with retainers and existing 50/50s (from Claude memory export, 21 Dec 2026)
+- Contact for proposals: sales@randtlabs.com, WhatsApp +44 7418 601399 (from Claude memory export, 21 Dec 2026)

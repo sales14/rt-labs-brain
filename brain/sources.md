@@ -1,8 +1,14 @@
 # Which tool holds what
-- Notion: CRM (as of 20 Dec 2026, from me)
+- R&T LABS HQ (randtlabshq.com): our own CRM (from Claude memory export, 21 Dec 2026)
+- Notion: earlier CRM and the R&T LABS hub (incl. "TikTok Shop – Product Log") (as of 20 Dec 2026, from me)
+- Craft: R&T LABS Dashboard: Client Notes (per-client "Client DNA" sheets, Templates, Helpful Docs incl. "Content Pillars"), team notes and costs, "PRICING BREAKDOWN" (from Claude memory export, 21 Dec 2026)
+- Trello: team to-do list and daily to-do lists; "LEADS" board in the R&T LABS LTD workspace (from Claude memory export, 21 Dec 2026)
+- TickTick: tasks and project management, shared with Taimoor (as of 20 Dec 2026, from me)
 - Metricool: social scheduling and analytics (as of 20 Dec 2026, from me)
+- Meta Business Suite / Ads Manager: client reporting and ads (from Claude memory export, 21 Dec 2026)
 - Frame.io: footage and edit review (as of 20 Dec 2026, from me)
 - WhatsApp: team and client chats (as of 20 Dec 2026, from me)
-- TickTick / Trello: tasks (as of 20 Dec 2026, from me)
-- Gmail, Google Drive, Canva, Higgsfield: email, files, design, AI media (as of 20 Dec 2026, from me)
+- Google Sheets: "RNT BUSINESS OUTREACH LIST" (from Claude memory export, 21 Dec 2026)
+- Gmail, Google Drive, Canva (brand kit, client templates), Higgsfield: email, files, design, AI media (as of 20 Dec 2026, from me)
+- Xero with Monzo Business: accounts (from Claude memory export, 21 Dec 2026)
 - This repo: the master record. Private GitHub repo sales14/rt-labs-brain, first pushed 21 Dec 2026

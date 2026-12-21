@@ -1,6 +1,11 @@
 # People
 - Three co-founders: Rafay, Talha and Taimoor (Tee) (as of 20 Dec 2026, from Rafay)
-- Rafay: co-founder. Everyone covers most roles; Rafay's main focus is strategy, content, client direction and outreach (as of 20 Dec 2026, from Rafay)
-- Talha Ahmad Barlas: co-founder (as of 20 Dec 2026, from setup notes)
+- Rafay (Muhammad Rafay Gul): co-founder. Everyone covers most roles; Rafay's main focus is strategy, content, client direction and outreach, and most ideation (as of 20 Dec 2026, from Rafay)
+- Talha Ahmad Barlas (T): co-founder; does most of the camera work (from Claude memory export, 21 Dec 2026)
 - Taimoor Barlas, goes by Tee: co-founder, Rafay's cousin (as of 20 Dec 2026, from Rafay)
-- Kamran Haider: accountant (as of 20 Dec 2026, from earlier chats)
+- Video editor ("he"): onboarded Sept 2026 for high-volume edits with daily rolling delivery (from Claude memory export, 21 Dec 2026)
+- SEO contractor: runs our website and SEO, posts weekly reports in the team group; the team wants to understand the reports and his plan better (from Claude memory export, 21 Dec 2026)
+- An investor and partner gives business guidance; details in private/ (from Claude memory export, 21 Dec 2026)
+- Kamran Haider: accountant, via the WhatsApp group "R&T Labs Accounting" (as of 20 Dec 2026, from earlier chats)
+- Omair: adviser on The UK Muslim and possible partner on Priety (from Claude memory export, 21 Dec 2026)
+- UK Muslim team: see clients/uk-muslim.md

@@ -1,2 +1,9 @@
 # Work index
 One line per thing we make: file · what it is.
+- outreach-free-audit.md · free audit outreach, voice-note follow-ups, cold calls
+- family-photo-popup.md · family photo pop-up event plan
+- grok-research-agents.md · caption, viral and niche research agents
+- portfolio.md · impact-led portfolio case studies
+- halal-food-festival.md · charity halal food festival idea with CMN
+- internal-systems.md · R&T LABS HQ CRM, client portals, proposal template, brand site
+- past-work.md · older one-off pieces from earlier chats
