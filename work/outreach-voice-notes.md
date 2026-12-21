@@ -47,3 +47,11 @@ Anyway, if you've got any questions at all, just let me know. I'm always happy t
 - Instagram voice notes are recorded live in the app. As far as I know you can't attach an audio file as a voice note. Options: play the file on a second device while holding the record button (some quality loss), or send it as a short video with the audio over your photo (looks less like a voice note). Test both on your own account first.
 - Because the script is universal, you could also just record it yourself once and reuse it. The clone earns its keep when you want new versions, A/B tests or follow-up notes without re-recording.
 - Sending the same message to lots of accounts quickly can trip Instagram's spam limits. Keep the pace human.
+
+## Sending as a real voice note from the Mac (BlackHole setup)
+1. Install BlackHole 2ch (free): existential.audio/blackhole, or in Terminal `brew install blackhole-2ch` if Homebrew is installed. Needs your Mac password. Restart the Mac afterwards.
+2. Audio MIDI Setup (Applications > Utilities): click +, Create Multi-Output Device, tick your speakers/headphones and BlackHole 2ch. This lets you hear the note while it plays into Instagram.
+3. Chrome: go to chrome://settings/content/microphone and choose BlackHole 2ch. Allow the mic for instagram.com.
+4. Sending: open the lead's DM on instagram.com, set Mac sound output to the Multi-Output Device, hold or click the mic button, play the voice-note file (QuickTime or Finder preview), stop recording when it ends, send.
+5. Afterwards: set Chrome's mic and Mac output back to normal so calls still work.
+Test on a DM to Tee first and listen on a phone.
