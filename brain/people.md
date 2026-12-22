@@ -9,3 +9,4 @@
 - Kamran Haider: accountant, via the WhatsApp group "R&T Labs Accounting" (as of 20 Dec 2026, from earlier chats)
 - Omair: adviser on The UK Muslim and possible partner on Priety (from Claude memory export, 21 Dec 2026)
 - UK Muslim team: see clients/uk-muslim.md
+- Muhammad Kazmi: edits client videos; holds the editing tasks on HQ (from HQ and WhatsApp, 22 Dec 2026)
