@@ -1,5 +1,5 @@
 # Which tool holds what
-- R&T LABS HQ (randtlabshq.com): our own CRM (from Claude memory export, 21 Dec 2026)
+- R&T LABS HQ (randtlabshq.com): our own CRM; team tasks, leads pipeline, client requests, invoices (from HQ, 22 Dec 2026)
 - Notion: earlier CRM and the R&T LABS hub (incl. "TikTok Shop – Product Log") (as of 20 Dec 2026, from me)
 - Craft: R&T LABS Dashboard: Client Notes (per-client "Client DNA" sheets, Templates, Helpful Docs incl. "Content Pillars"), team notes and costs, "PRICING BREAKDOWN" (from Claude memory export, 21 Dec 2026)
 - Trello: team to-do list and daily to-do lists; "LEADS" board in the R&T LABS LTD workspace (from Claude memory export, 21 Dec 2026)

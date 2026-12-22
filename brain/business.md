@@ -5,7 +5,9 @@
   - A clear strategy and intention for every client, and real results for all of them
   - Keep developing our skills; become masters at what we do
   - New year: win more clients. A few potential deals lined up; grow through outreach, building trust and our own content
-  - Push our own content, not just clients'
+  - Push our own content, not just clients'. Pillars set 22 Dec 2026, see work/own-content.md
+  - January: strong, planned outreach, see work/january-outreach.md (from Rafay, 22 Dec 2026)
+  - Client content is only scheduled with a strategy and intention behind it, videos included (from Rafay, 21 Dec 2026)
 - Clients: 8 monthly social retainers plus Crawley Talks ad hoc; one file each in clients/ (from Claude memory export, 21 Dec 2026)
 - Packages (from Claude memory export, 21 Dec 2026):
   - Taster Shoot at the hourly rate, now £100 per hour (was £90); about 2 hours; hired hall or community centre when a space is needed (about £25 to £55 per hour)
