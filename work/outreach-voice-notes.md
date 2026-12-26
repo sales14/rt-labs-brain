@@ -55,3 +55,8 @@ Anyway, if you've got any questions at all, just let me know. I'm always happy t
 4. Sending: open the lead's DM on instagram.com, set Mac sound output to the Multi-Output Device, hold or click the mic button, play the voice-note file (QuickTime or Finder preview), stop recording when it ends, send.
 5. Afterwards: set Chrome's mic and Mac output back to normal so calls still work.
 Test on a DM to Tee first and listen on a phone.
+
+## Where this stands (26 Dec 2026)
+- Rafay's idea: make the universal note once as an MP3 or MP4. It works if you then play it into each lead's DM by hand. About 30 seconds per lead
+- Advice: no bots. Automated sending breaks Instagram's rules and risks the account, and every send needs Rafay's yes
+- Still needed from Rafay: pick script A, B or C, and record the 2-minute sample
