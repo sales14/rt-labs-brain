@@ -12,3 +12,4 @@ One line per thing we make: file · what it is.
 - internal-systems.md · R&T LABS HQ CRM, client portals, proposal template, brand site
 - past-work.md · older one-off pieces from earlier chats
 - crawley-community-clubs.md · directory of clubs in Crawley community halls, with contacts
+- https://claude.ai/artifact/Y5HbjbENvVueRg8Fh75voE · AC Sussex strategy and plan deck, to present to the client
