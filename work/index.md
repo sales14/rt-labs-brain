@@ -11,3 +11,4 @@ One line per thing we make: file · what it is.
 - halal-food-festival.md · charity halal food festival idea with CMN
 - internal-systems.md · R&T LABS HQ CRM, client portals, proposal template, brand site
 - past-work.md · older one-off pieces from earlier chats
+- crawley-community-clubs.md · directory of clubs in Crawley community halls, with contacts
